@@ -1,0 +1,23 @@
+.flex{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:20px;
+}
+.flex p1{
+    background:yellow;
+    padding:5px;
+    border:4px black;
+
+}
+.flex p2{
+    background:red;
+    padding:5px;
+    border:4px  black;
+
+}
+.flex p3{
+    background:purple;
+    padding:5px;
+    border:4px black;
+}
